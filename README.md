@@ -1,9 +1,15 @@
 # LineageOS-Mode1-MD-07P
-LineageOS for the Mode1 Pocket MD-07P
+Personal LineageOS builds for the Mode1 Pocket MD-07P
 
 -----
 <a href="https://github.com/KawashiroDev/LineageOS-Mode1-MD-07P/blob/main/Installing.md">Installing</a> \
 <a href="https://github.com/KawashiroDev/LineageOS-Mode1-MD-07P/blob/main/After_installing.md">After Installing</a>
+
+-----
+#### Issues
+- Outbound VoLTE calls may fail.\
+Inbound calls are unaffected, restarting the phone or disabling VoLTE works as a workaround
+
 
 -----
 #### Untested features
