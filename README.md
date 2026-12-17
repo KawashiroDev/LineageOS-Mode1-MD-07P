@@ -10,6 +10,8 @@ Personal LineageOS builds for the Mode1 Pocket MD-07P
 - Outbound VoLTE calls may fail.\
 Inbound calls are unaffected, restarting the phone or disabling VoLTE works as a workaround
 
+- Dynamic system updates won't boot
+
 
 -----
 #### Untested features
